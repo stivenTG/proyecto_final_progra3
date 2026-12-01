@@ -68,7 +68,7 @@ if __name__ == "__main__":
     imprimir_plan("PARTE II - HEURÍSTICA 2: ALUMNO OCUPADO (Máx. 15 cr.)", plan_ocupado)
 
     # 4. Ejecutar Opcional (+1.0): Aprendizaje por Refuerzo (Q-Learning)
-    plan_rl, estados_rl = entrenar_q_learning(5000)
+    plan_rl, estados_rl = entrenar_q_learning(1500)
     imprimir_plan(f"OPCIONAL (+1.0): AGENTE Q-LEARNING ({estados_rl} estados)", plan_rl)
 
     # 5. Tabla Resumen Comparativa
